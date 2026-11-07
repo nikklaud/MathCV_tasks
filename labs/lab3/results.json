@@ -1,0 +1,65 @@
+{
+  "q1_mag": 178.88543819998318,
+  "q1_ang": 26.56505117707799,
+  "q2_Ix": 10.0,
+  "q2_Iy": 18.0,
+  "q2_lap": 14,
+  "size": [
+    2040,
+    1536
+  ],
+  "mag_max": 130.43197460745583,
+  "mag_mean": 5.8519920437027215,
+  "sobel_mae_x": 1.3511185935286916,
+  "sobel_mae_y": 1.2917302670383957,
+  "sobel_corr_x": 0.933908330676271,
+  "sobel_corr_y": 0.9454919765888427,
+  "sobel_corr_mag": 0.961591104492142,
+  "filter2d_maxdiff_x": 0.0,
+  "filter2d_maxdiff_y": 0.0,
+  "canny": [
+    {
+      "low": 20,
+      "high": 60,
+      "edge_pct": 8.42,
+      "components": 6375,
+      "edge_px": 263877
+    },
+    {
+      "low": 50,
+      "high": 150,
+      "edge_pct": 2.95,
+      "components": 1476,
+      "edge_px": 92420
+    },
+    {
+      "low": 100,
+      "high": 200,
+      "edge_pct": 0.95,
+      "components": 819,
+      "edge_px": 29868
+    },
+    {
+      "low": 150,
+      "high": 250,
+      "edge_pct": 0.36,
+      "components": 386,
+      "edge_px": 11279
+    }
+  ],
+  "erode_xor_diff": 0,
+  "mask": {
+    "clean_fg_pct": 56.78,
+    "noisy_fg_pct": 57.34,
+    "eroded_fg_pct": 55.39,
+    "clean_comp": 726,
+    "noisy_comp": 13161,
+    "eroded_comp": 532,
+    "opened_fg_pct": 56.55,
+    "opened_comp": 420
+  },
+  "atan_demo": {
+    "arctan(Gy/Gx), Gx=-160,Gy=80": -26.565051177077994,
+    "atan2(80,-160)": 153.434948822922
+  }
+}
